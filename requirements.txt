@@ -1,0 +1,12 @@
+# Çalışma zamanı bağımlılıkları (ayrıntı: docs/05_kutuphaneler_ve_kaynaklar.md)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+openpyxl>=3.1
+PyYAML>=6.0
+
+# Geliştirme
+pytest>=8.0
+ruff>=0.5

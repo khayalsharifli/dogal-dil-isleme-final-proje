@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Yeniden üretilebilen ara veriler (bkz. `talkmoves prepare`)
+data/processed/
+
+# Editör / işletim sistemi
+.idea/
+.vscode/
+.DS_Store
+.ipynb_checkpoints/

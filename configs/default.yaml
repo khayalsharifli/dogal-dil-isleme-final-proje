@@ -1,0 +1,41 @@
+# Deneyin bütün ayarları tek yerde tutulur; kodda sabit ("sihirli") sayı yoktur.
+# Yollar depo köküne göredir.
+
+seed: 42
+
+paths:
+  raw_dir: data/raw/TalkMoves-main/data
+  processed_dir: data/processed
+  results_dir: results
+
+data:
+  train_file: train_data_504.xlsx      # veri setinin resmî eğitim bölümü (ders bazında)
+  test_file: test_data_63.xlsx         # veri setinin resmî test bölümü (ders bazında)
+  missing_text_token: bosmetin         # metni boş kalan cümleler için yer tutucu
+  min_words_for_overlap: 6             # ders benzerliği yalnızca uzun cümlelerle ölçülür
+  max_lessons_per_sentence: 5          # çok derste geçen kalıp cümleler benzerliğe sayılmaz
+  duplicate_threshold: 0.80            # bu oranın üstünde örtüşen dersler "kopya" sayılır
+  group_threshold: 0.30                # bu oranın üstünde örtüşen dersler aynı gruba alınır
+
+pairs:
+  teacher_context_sentences: 3         # öğretmen sırasının son kaç cümlesi metin bağlamı olur
+
+split:
+  validation_fraction: 0.15            # eğitim gruplarının doğrulamaya ayrılan payı
+
+model:
+  word_ngram_range: [1, 2]
+  min_df: 2
+  sublinear_tf: true
+  c_grid: [0.03, 0.1, 0.3, 1.0, 3.0, 10.0]   # doğrulama kümesinde aranan C değerleri
+  class_weight: balanced
+  max_iter: 3000
+
+bootstrap:
+  n_resamples: 2000                    # ders bazında (kümeli) yeniden örnekleme sayısı
+  confidence: 0.95
+
+errors:
+  examples_per_confusion: 6            # her karışıklık çifti için dışa aktarılan örnek sayısı
+  top_confusions: 6
+  max_chars: 160                       # örnek metinlerin kısaltma sınırı
