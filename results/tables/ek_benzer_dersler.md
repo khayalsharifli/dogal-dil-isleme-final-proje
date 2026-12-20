@@ -9,8 +9,8 @@
 | Boats and Fish 4_Grade 4 .xlsx | Maher_Fractions_Grade 4.xlsx | 110 | 0,96 | kopya: biri çıkarıldı |
 | Maher_Equivalence 2_Grade 4.xlsx | Video Mosaic Grade 4 Large Model equivalence 2.xlsx | 80 | 0,95 | kopya: biri çıkarıldı |
 | Maher_Equivalence 1_Grade 4.xlsx | Video Mosaic Grade 4 Building large models 1.xlsx | 100 | 0,92 | kopya: biri çıkarıldı |
-| Maher_Equivalence 2_Grade 4.xlsx | Video Mosaic Grade 4 Large Model equivalence 3.xlsx | 130 | 0,91 | kopya: biri çıkarıldı |
 | Boats and Fish 1_Grade 4.xlsx | Maher_Fractions_Grade 4.xlsx | 120 | 0,91 | kopya: biri çıkarıldı |
+| Maher_Equivalence 2_Grade 4.xlsx | Video Mosaic Grade 4 Large Model equivalence 3.xlsx | 130 | 0,91 | kopya: biri çıkarıldı |
 | TalkBack.Year1.Levy.Fall.120319_.xlsx | TalkBack.Year1.Levy.Spring.120319.xlsx | 201 | 0,88 | kopya: biri çıkarıldı |
 | Intro quadratic equations_grade 6.xlsx | Video Mosaic Grade 6 1 variable 3.xlsx | 47 | 0,85 | kopya: biri çıkarıldı |
 | Maher_Equivalence 1_Grade 4.xlsx | Video Mosaic Grade 4 Building large models 3.xlsx | 47 | 0,82 | kopya: biri çıkarıldı |

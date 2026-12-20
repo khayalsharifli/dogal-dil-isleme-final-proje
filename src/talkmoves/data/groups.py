@@ -76,8 +76,9 @@ def lesson_overlaps(utterances: pd.DataFrame, config: Config) -> pd.DataFrame:
         for (a, b), count in shared.items()
     ]
     columns = ["lesson_a", "lesson_b", "shared", "overlap"]
+    # Eşit örtüşmelerde sıra ders adına göre belirlenir: çıktı çalıştırmadan çalıştırmaya değişmez.
     return pd.DataFrame(rows, columns=columns).sort_values(
-        "overlap", ascending=False, ignore_index=True
+        ["overlap", "lesson_a", "lesson_b"], ascending=[False, True, True], ignore_index=True
     )
 
 
