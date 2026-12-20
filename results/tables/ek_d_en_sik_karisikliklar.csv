@@ -1,0 +1,7 @@
+Gerçek etiket,Tahmin,Hata sayısı,Tüm hatalardaki payı
+Hamle yok,İddia öne sürme,440,0.2140077821011673
+İddia öne sürme,Hamle yok,352,0.17120622568093385
+İddia öne sürme,Kanıt / gerekçe sunma,202,0.09824902723735408
+Başka bir öğrenciyle ilişkilendirme,İddia öne sürme,185,0.08998054474708171
+Kanıt / gerekçe sunma,İddia öne sürme,179,0.08706225680933852
+Hamle yok,Daha fazla bilgi isteme,154,0.07490272373540856

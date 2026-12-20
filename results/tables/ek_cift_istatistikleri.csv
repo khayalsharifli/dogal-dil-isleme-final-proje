@@ -1,0 +1,8 @@
+Özellik,Ortalama,Ortanca,%90,En büyük
+Öğrenci cümlesi uzunluğu (kelime),5.859370453417318,4.0,13.0,125.0
+Öğretmen bağlamı uzunluğu (kelime),15.130547900655564,12.0,32.0,131.0
+Öğretmen sırasındaki cümle sayısı,4.120089690704003,2.0,9.0,470.0
+Öğrenci cümlesinin sıra içi konumu,12.610735498005923,1.0,11.0,758.0
+Sıradaki ilk cümle olan öğrenci cümlelerinin payı,0.6148434691816579,,,
+Metni eksik (yer tutuculu) öğrenci cümlelerinin payı,0.015422008455574003,,,
+Tekrarlanan öğrenci cümlesi metinlerinin payı,0.3694264245245879,,,
