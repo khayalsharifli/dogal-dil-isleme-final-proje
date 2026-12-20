@@ -45,7 +45,7 @@ verilmiştir.
 | --- | --- | ---: | --- | ---: | --- |
 | A1 − A0 | öğretmen hamlesi | +0,242 | [0,219; 0,263] | ≈ 0,001 | **H1 desteklendi** |
 | A2 − A0 | öğretmen metni | +0,214 | [0,192; 0,237] | ≈ 0,001 | – |
-| A3 − A2 | öğretmen hamlesi | +0,066 | [0,048; 0,086] | ≈ 0,001 | – |
+| A3 − A2 | öğretmen hamlesi | +0,066 | [0,047; 0,086] | ≈ 0,001 | – |
 | B1 − B0 | öğretmen hamlesi | +0,023 | [0,013; 0,033] | ≈ 0,001 | **H2 desteklendi** |
 | B2 − B0 | öğretmen metni | +0,032 | [0,014; 0,047] | ≈ 0,001 | – |
 | B3 − B2 | öğretmen hamlesi | +0,018 | [0,009; 0,029] | ≈ 0,001 | **H3 desteklendi** |
