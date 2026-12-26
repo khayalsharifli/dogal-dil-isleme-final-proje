@@ -2,8 +2,8 @@
 
 **TalkMoves sınıf diyaloglarında öğretmen konuşma hamlesinin öğrenci konuşma hamlesiyle ilişkisi**
 
-Doğal Dil İşleme dersi doktora final projesi · İstanbul Beykent Üniversitesi, Bilgisayar Mühendisliği (TR) Doktora Programı
-Hazırlayan: Khayal Sharifli
+Doğal Dil İşleme dersi doktora final projesi · İstanbul Beykent Üniversitesi, Bilgisayar Mühendisliği (TR) Doktora Programı  
+Hazırlayan: Khayal Sharifli  
 Dersin sorumlusu: Dr. Öğr. Üyesi Ebru İnan Barutcu
 
 ---
